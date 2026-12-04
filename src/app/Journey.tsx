@@ -188,18 +188,18 @@ function KeepExploring() {
           <span className="jx-more-name">Photos →</span>
           <span className="jx-more-line">The rest of real life</span>
         </Link>
-        <a href="https://jadenraats-oh5712xl4-raatsja74s-projects.vercel.app/?utm_source=chatgpt.com" className="jx-more-row">
+        <Link href="/vercel-preview" className="jx-more-row">
           <span className="jx-more-name">Vercel preview →</span>
           <span className="jx-more-line">A preview build of the site</span>
-        </a>
-        <a href="https://jaden-homepage-paper-preview.raatsja745.chatgpt.site" className="jx-more-row">
+        </Link>
+        <Link href="/paper-preview" className="jx-more-row">
           <span className="jx-more-name">Paper homepage preview →</span>
           <span className="jx-more-line">A paper-style take on the homepage</span>
-        </a>
-        <a href="https://jadenraats-field-notes-private.jadenraats74.chatgpt.site" className="jx-more-row">
+        </Link>
+        <Link href="/field-notes" className="jx-more-row">
           <span className="jx-more-name">Field Notes →</span>
           <span className="jx-more-line">Private site</span>
-        </a>
+        </Link>
       </div>
     </section>
   );
