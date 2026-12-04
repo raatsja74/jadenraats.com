@@ -571,3 +571,9 @@ h1, h2, h3 { letter-spacing: -0.025em; }
 @media(max-width:900px) { .jd-photos-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .jd-photo-card:first-child { grid-column: span 1; } .jd-photo-card:first-child img { aspect-ratio: 1.2; } }
 @media(max-width:600px) { .jd-photos { padding: 104px 20px 24px; } .jd-photos-heading { display: block; padding-bottom: 28px; } .jd-photos-heading h1 { font-size: 44px; } .jd-photos-actions { flex-direction: row; justify-content: space-between; align-items: center; margin-top: 24px; gap: 12px; } .jd-photos-actions p { font-size: 12px; } .jd-photos-actions a { padding-inline: 16px; } .jd-photos-intro { font-size: 18px; } .jd-photos-tools { flex-direction: column; align-items: stretch; gap: 16px; padding: 20px 0; } .jd-photos-search { width: 100%; } .jd-photos-grid { grid-template-columns: minmax(0,1fr); } .jd-photo-image img,.jd-photo-card:first-child img { aspect-ratio: .95; } .jd-photo-caption { padding: 16px 20px; } .jd-photo-dialog-inner { padding: 16px; } .jd-photo-dialog-info h2 { font-size: 20px; } .jd-photo-full img { max-height: 70dvh; } .jd-photos-end { margin-top: 40px; font-size: 12px; } }
 @media(prefers-reduced-motion:reduce) { .jd-photo-card,.jd-photo-image>span { transition: none; } .jd-photo-card:hover { transform: none; } }
+
+/* Paper homepage preview typography */
+.paper-mark { font-family: Arial, sans-serif; }
+.paper-intro h1 { font-family: var(--font-display); }
+.paper-surname { font-family: Georgia, serif; }
+.paper-section-head h2, .paper-explore h2 { font-family: var(--font-display); }
