@@ -70,6 +70,10 @@ export default function CommandCenter() {
               <span className="sr-only">Opens in a new tab</span>
             </a>
           ))}
+          <a href="/agent-room" className="cc-panel">
+            <h2 className="display">Agent Room</h2>
+            <p>Open Hermes and Codex sessions and check connected Macs.</p>
+          </a>
         </section>
         {embedded && (
           <section id="dashboard-frame" className="cc-workspace" aria-label="Embedded private dashboard" onKeyDown={(event) => { if (event.key === "Escape") close(); }}>
